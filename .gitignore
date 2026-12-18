@@ -19,3 +19,4 @@ Content/Collections/
 *.patch
 *.bak
 Tools/textures/
+!Presentation/*.mp4

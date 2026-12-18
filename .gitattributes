@@ -4,3 +4,5 @@
 *.fbx binary
 *.png binary
 *.wav binary
+Presentation/** -text
+*.mp4 binary
